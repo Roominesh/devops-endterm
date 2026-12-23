@@ -31,8 +31,17 @@
 
 ## Pending external GitHub verification
 
-- [ ] repository created under the user's account
-- [ ] feature branches pushed
-- [ ] pull requests created and merged
-- [ ] annotated v1.0 tag pushed
-- [ ] GitHub Release published
+- [x] repository created under the user's account
+- [x] feature branches pushed
+- [x] pull requests created and merged
+- [x] annotated v1.0 tag pushed
+- [x] GitHub Release published
+
+Repository: https://github.com/Roominesh/devops-endterm
+
+Pull requests:
+
+- https://github.com/Roominesh/devops-endterm/pull/1
+- https://github.com/Roominesh/devops-endterm/pull/2
+
+Release: https://github.com/Roominesh/devops-endterm/releases/tag/v1.0
