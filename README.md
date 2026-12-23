@@ -137,8 +137,11 @@ git --no-pager log --oneline --decorate --graph --all
 ## Git workflow
 
 Development uses `feature/monitoring-system` and `feature/health-check`.
-GitHub PR creation, PR merging, public push, tag push and release publication
-require separate approval because they are externally visible.
+The published repository is https://github.com/Roominesh/devops-endterm.
+Feature pull requests:
+
+- https://github.com/Roominesh/devops-endterm/pull/1
+- https://github.com/Roominesh/devops-endterm/pull/2
 
 ## Troubleshooting
 
