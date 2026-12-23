@@ -23,7 +23,7 @@ fi
 apt-get update
 DEBIAN_FRONTEND=noninteractive apt-get install -y \
   python3 python3-pip python3-venv nginx git curl wget ufw openssh-server \
-  dnsutils iproute2
+  dnsutils iproute2 rsync
 
 if ! id devopsapp >/dev/null 2>&1; then
   useradd --system --home "$INSTALL_DIR" --shell /usr/sbin/nologin devopsapp
