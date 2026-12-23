@@ -7,6 +7,13 @@ CPU_WARN="${CPU_WARN:-80}"
 HEALTH_URL="${HEALTH_URL:-http://127.0.0.1/health}"
 LOG_FILE="${MONITOR_LOG:-/home/roominesh/devops-endterm/logs/monitor.log}"
 
+for threshold in "$DISK_WARN" "$MEM_WARN" "$CPU_WARN"; do
+  if [[ ! "$threshold" =~ ^([0-9]|[1-9][0-9]|100)$ ]]; then
+    printf 'Invalid threshold: %s (must be an integer from 0 to 100)\n' "$threshold" >&2
+    exit 3
+  fi
+done
+
 mkdir -p "$(dirname "$LOG_FILE")"
 status=0
 timestamp() { date --iso-8601=seconds; }
