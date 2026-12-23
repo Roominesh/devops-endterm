@@ -1,0 +1,16 @@
+[Unit]
+Description=DevOps End-Term Flask Application
+After=network.target
+
+[Service]
+Type=simple
+User=devopsapp
+Group=devopsapp
+WorkingDirectory=/opt/devops-endterm
+EnvironmentFile=-/etc/devops-endterm/app.env
+ExecStart=/opt/devops-endterm/.venv/bin/gunicorn --config /opt/devops-endterm/config/gunicorn.conf.py app.app:app
+Restart=on-failure
+RestartSec=3
+
+[Install]
+WantedBy=multi-user.target
