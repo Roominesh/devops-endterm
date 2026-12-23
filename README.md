@@ -112,6 +112,8 @@ DISK_WARN=80 MEM_WARN=80 CPU_WARN=80 \
 
 The monitor logs timestamped OK/WARNING/ERROR records and uses exit codes:
 0 for success, 1 for warning, 2 for monitoring error.
+The monitoring-system branch adds disk, memory and CPU thresholds to the
+timestamped log, while preserving the application availability check.
 
 ## Testing
 
