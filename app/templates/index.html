@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>{{ app_name }}</title>
+    <style>
+      body { font-family: system-ui, sans-serif; margin: 3rem auto; max-width: 760px; color: #17202a; }
+      .card { border: 1px solid #d9e2ec; border-radius: 12px; padding: 2rem; box-shadow: 0 8px 24px rgba(0,0,0,.08); }
+      code { background: #eef3f7; padding: .2rem .4rem; border-radius: 4px; }
+    </style>
+  </head>
+  <body>
+    <main class="card">
+      <h1>{{ app_name }}</h1>
+      <p>{{ app_message }}</p>
+      <p>Endpoints: <code>/health</code> and <code>/info</code></p>
+    </main>
+  </body>
+</html>
