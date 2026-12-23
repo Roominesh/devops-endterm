@@ -9,7 +9,18 @@ Work is committed in small, meaningful units. External PR creation and merging
 require GitHub authentication and approval.
 
 ## Controlled merge conflict
+The conflict exercise changed the same README monitoring section independently
+on `feature/health-check` and `feature/monitoring-system`.
 
-The conflict exercise changes overlapping README text on two feature branches,
-is merged locally, resolved by retaining correct combined wording, and committed
-with a merge-resolution commit.
+Commands used:
+
+```bash
+git switch main
+git merge --no-ff feature/health-check
+git merge --no-ff feature/monitoring-system
+```
+
+Git reported `CONFLICT (content): Merge conflict in README.md`. The conflict
+was resolved by preserving both features in one accurate paragraph. The resolved
+file was tested with `git diff --check`, staged, and committed as a merge
+resolution.

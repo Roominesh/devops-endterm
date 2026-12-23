@@ -111,9 +111,9 @@ DISK_WARN=80 MEM_WARN=80 CPU_WARN=80 \
 ```
 
 The monitor logs timestamped OK/WARNING/ERROR records and uses exit codes:
-0 for success, 1 for warning, 2 for monitoring error.
-The health-check branch adds direct HTTP validation for `/health` and fails
-with exit code 2 when the application cannot be reached.
+0 for success, 1 for warning, 2 for monitoring error. It combines direct
+`/health` HTTP validation with disk, memory and CPU thresholds. A health or
+application failure returns exit code 2; resource threshold warnings return 1.
 
 ## Testing
 
