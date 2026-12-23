@@ -16,3 +16,8 @@ def test_home_endpoint():
 def test_info_endpoint():
     client = app.test_client()
     assert client.get("/info").status_code == 200
+
+
+def test_unknown_endpoint_returns_not_found():
+    client = app.test_client()
+    assert client.get("/not-found").status_code == 404
