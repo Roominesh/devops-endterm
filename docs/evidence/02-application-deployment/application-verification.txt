@@ -1,0 +1,17 @@
+== pytest ==
+...                                                                      [100%]
+3 passed in 0.09s
+== routes ==
+Endpoint  Methods  Rule                   
+--------  -------  -----------------------
+health    GET      /health                
+index     GET      /                      
+info      GET      /info                  
+static    GET      /static/<path:filename>
+== shell syntax ==
+bash -n: PASS
+== listener ==
+LISTEN 0      2048        127.0.0.1:8000       0.0.0.0:*    users:(("gunicorn",pid=16873,fd=5),("gunicorn",pid=16872,fd=5),("gunicorn",pid=16864,fd=5))
+== health ==
+{"service":"devops-endterm","status":"healthy"}
+

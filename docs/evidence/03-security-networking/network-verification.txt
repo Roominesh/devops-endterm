@@ -1,0 +1,51 @@
+== network ==
+1: lo: <LOOPBACK,UP,LOWER_UP> mtu 65536 qdisc noqueue state UNKNOWN group default qlen 1000
+    link/loopback 00:00:00:00:00:00 brd 00:00:00:00:00:00
+    inet 127.0.0.1/8 scope host lo
+       valid_lft forever preferred_lft forever
+    inet 10.255.255.254/32 brd 10.255.255.254 scope global lo
+       valid_lft forever preferred_lft forever
+    inet6 ::1/128 scope host 
+       valid_lft forever preferred_lft forever
+2: eth0: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc mq state UP group default qlen 1000
+    link/ether 00:15:5d:c0:59:0f brd ff:ff:ff:ff:ff:ff
+    inet 172.22.176.67/20 brd 172.22.191.255 scope global eth0
+       valid_lft forever preferred_lft forever
+    inet6 fe80::215:5dff:fec0:590f/64 scope link 
+       valid_lft forever preferred_lft forever
+default via 172.22.176.1 dev eth0 proto kernel onlink 
+172.22.176.0/20 dev eth0 proto kernel scope link src 172.22.176.67 
+== listening ==
+Netid State  Recv-Q Send-Q  Local Address:Port  Peer Address:PortProcess                                                                                     
+udp   UNCONN 0      0          127.0.0.54:53         0.0.0.0:*                                                                                               
+udp   UNCONN 0      0       127.0.0.53%lo:53         0.0.0.0:*                                                                                               
+udp   UNCONN 0      0      10.255.255.254:53         0.0.0.0:*                                                                                               
+udp   UNCONN 0      0           127.0.0.1:323        0.0.0.0:*                                                                                               
+udp   UNCONN 0      0               [::1]:323           [::]:*                                                                                               
+tcp   LISTEN 0      511         127.0.0.1:46805      0.0.0.0:*    users:(("MainThread",pid=707,fd=30))                                                       
+tcp   LISTEN 0      4096    127.0.0.53%lo:53         0.0.0.0:*                                                                                               
+tcp   LISTEN 0      511         127.0.0.1:38735      0.0.0.0:*    users:(("MainThread",pid=707,fd=31))                                                       
+tcp   LISTEN 0      4096       127.0.0.54:53         0.0.0.0:*                                                                                               
+tcp   LISTEN 0      1000   10.255.255.254:53         0.0.0.0:*                                                                                               
+tcp   LISTEN 0      5           127.0.0.1:8080       0.0.0.0:*                                                                                               
+tcp   LISTEN 0      2048        127.0.0.1:8000       0.0.0.0:*    users:(("gunicorn",pid=16873,fd=5),("gunicorn",pid=16872,fd=5),("gunicorn",pid=16864,fd=5))
+tcp   LISTEN 0      511         127.0.0.1:36247      0.0.0.0:*    users:(("MainThread",pid=643,fd=22))                                                       
+tcp   LISTEN 0      511           0.0.0.0:8443       0.0.0.0:*                                                                                               
+tcp   LISTEN 0      511           0.0.0.0:80         0.0.0.0:*                                                                                               
+tcp   LISTEN 0      511              [::]:8443          [::]:*                                                                                               
+tcp   LISTEN 0      511              [::]:80            [::]:*                                                                                               
+== DNS ==
+104.20.23.154
+172.66.147.243
+== ping ==
+PING 127.0.0.1 (127.0.0.1) 56(84) bytes of data.
+64 bytes from 127.0.0.1: icmp_seq=1 ttl=64 time=1.23 ms
+64 bytes from 127.0.0.1: icmp_seq=2 ttl=64 time=0.030 ms
+64 bytes from 127.0.0.1: icmp_seq=3 ttl=64 time=0.051 ms
+
+--- 127.0.0.1 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2126ms
+rtt min/avg/max/mdev = 0.030/0.436/1.228/0.559 ms
+== firewall (requires sudo) ==
+sudo: a password is required
+sudo unavailable

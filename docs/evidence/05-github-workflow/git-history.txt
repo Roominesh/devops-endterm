@@ -1,0 +1,20 @@
+*   1796405 (HEAD -> main) Resolve README monitoring feature conflict
+|\  
+| * 8d519cf (feature/monitoring-system) Add resource monitoring feature
+* |   90be93f Merge feature/health-check
+|\ \  
+| |/  
+|/|   
+| * b831164 (feature/health-check) Add health endpoint verification feature
+|/  
+* 9062488 Document architecture security and troubleshooting
+* 981183c Add reproducible setup and deployment scripts
+* a9f97b0 Implement monitoring and health automation
+* f95b0c2 Add systemd application service
+* 822058a Add Nginx reverse proxy configuration
+* f0dc423 Add environment and Gunicorn configuration
+* 80a7b83 Add Flask application and health tests
+* f0a3316 Initial project structure and documentation
+  feature/health-check      b831164 Add health endpoint verification feature
+  feature/monitoring-system 8d519cf Add resource monitoring feature
+* main                      1796405 Resolve README monitoring feature conflict
